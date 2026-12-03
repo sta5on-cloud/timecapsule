@@ -5,6 +5,7 @@
 - **Сервис:** AWS Systems Manager (Session Manager и Run Command), на курсе не разбирался
 - **Репозиторий:** https://github.com/sta5on-cloud/timecapsule
 - **Отчёт ЛР7:** [docs/lab7/README.md](../lab7/README.md)
+- **Презентация:** [presentation.pdf](presentation.pdf)
 
 ## Зачем
 
